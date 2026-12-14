@@ -1,0 +1,130 @@
+{
+ "standard": "D351-79",
+ "review": "pending",
+ "source": {
+  "file": null,
+  "pages": [],
+  "note": "The source of EPC-291 gives the clause but not the file or the page. A person must supply them before any value is approved or used."
+ },
+ "id": "annex-iv-table-2-illuminance",
+ "title": "Annex IV, Table 2: minimum service illuminance by activity (offices, banks, hotels, dwellings, garages, general mechanics)",
+ "keywords": [
+  "illuminance",
+  "lux",
+  "offices",
+  "banks",
+  "hotels",
+  "dwellings",
+  "garages",
+  "mechanics",
+  "table 2"
+ ],
+ "clause": "Annex IV, Table 2",
+ "rows": [
+  {
+   "id": "D351-AIV-T2-oficina-general",
+   "area": "Offices",
+   "summary": "General office work: minimum service value.",
+   "value": 500,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-oficina-especial",
+   "area": "Offices",
+   "summary": "Special office work (data processing).",
+   "value": 750,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-oficina-hall",
+   "area": "Offices",
+   "summary": "Halls open to the public.",
+   "value": 200,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-oficina-conferencias",
+   "area": "Offices",
+   "summary": "Conference room.",
+   "value": 300,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-oficina-circulacion",
+   "area": "Offices",
+   "summary": "Circulation.",
+   "value": 200,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-banco-general",
+   "area": "Banks",
+   "summary": "General lighting.",
+   "value": 500,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-banco-cajas",
+   "area": "Banks",
+   "summary": "Writing areas and cash desks.",
+   "value": 750,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-hotel-circulacion",
+   "area": "Hotels",
+   "summary": "Corridors, landings and lifts; stairs.",
+   "value": 100,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-hotel-hall",
+   "area": "Hotels",
+   "summary": "Entrance hall.",
+   "value": 300,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-vivienda-bano",
+   "area": "Dwellings",
+   "summary": "Bathroom, general lighting.",
+   "value": 100,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-vivienda-dormitorio",
+   "area": "Dwellings",
+   "summary": "Bedroom, general and local.",
+   "value": 200,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-vivienda-cocina",
+   "area": "Dwellings",
+   "summary": "Kitchen, work area.",
+   "value": 200,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-garaje-general",
+   "area": "Garages",
+   "summary": "General lighting.",
+   "value": 100,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-mecanica-banco-general",
+   "area": "General mechanics",
+   "summary": "Machines and benches, general lighting.",
+   "value": 300,
+   "unit": "lx"
+  },
+  {
+   "id": "D351-AIV-T2-mecanica-deposito",
+   "area": "General mechanics",
+   "summary": "Material store.",
+   "value": 100,
+   "unit": "lx"
+  }
+ ]
+}

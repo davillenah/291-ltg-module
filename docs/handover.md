@@ -12,8 +12,8 @@ The result is `.lightingharness/build/handoff/<profile>.json` inside the project
 `handoffs/<profile>.json`; asking for something nobody publishes is an error.
 
 ## Profiles
-None yet. The first one, for the drawing and 3D harness, is defined with the first module that publishes a design
-(see `docs/agile/PRODUCT_BACKLOG.md`).
+`cad-bim` (`handoffs/cad-bim.json`): the luminaire positions and totals of interior, exterior and emergency lighting, for the
+drawing and 3D harness. A project with invented data is never handed over.
 
 ## Limits
 The file holds project data: it stays with the project and is never committed.

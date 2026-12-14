@@ -1,0 +1,11 @@
+{
+  "id": "emergency-lighting",
+  "version": "1.0.0",
+  "title": "Emergency lighting",
+  "question": "How many emergency luminaires does each room need and do the escape routes keep the minimum illuminance?",
+  "entry_point": "lightingharness.modules.emergency_lighting.module:EmergencyLightingModule",
+  "template": "template.es.md",
+  "requires": ["luminaire.catalogue"],
+  "publishes": ["emergency.luminaire_count", "emergency.installed_power_w", "emergency.all_comply"],
+  "delivery": {"es": ["Iluminación de emergencia", "Iluminación de emergencia"], "en": ["Emergency lighting", "Emergency lighting"]}
+}

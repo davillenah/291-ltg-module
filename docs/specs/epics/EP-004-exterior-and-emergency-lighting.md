@@ -12,11 +12,11 @@ Cover roads, yards and escape routes.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `exterior-lighting` module.
-- [ ] `emergency-lighting` module.
+- [x] `exterior-lighting` module.
+- [x] `emergency-lighting` module.
 
 ## Source in EPC-291
-none: written for this harness. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.
+calculation/lighting (`emergency.py`, `exterior.py`). Ported once, as in `docs/adr/0006-port-from-epc-291.md`.
 
 ## Acceptance
 - Every story is done with tests; both languages are generated; no design value is hard-coded.

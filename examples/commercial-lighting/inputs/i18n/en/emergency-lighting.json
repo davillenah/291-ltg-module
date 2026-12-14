@@ -1,0 +1,29 @@
+{
+ "rooms": [
+  {
+   "name": "Example hall",
+   "criteria_source": "example criterion, fictitious"
+  }
+ ],
+ "output_text": {
+  "words": {
+   "yes": "Yes",
+   "no": "No",
+   "approved": "Approved",
+   "pending": "Pending review"
+  },
+  "messages": {
+   "pending_review": "The criteria of room {id} are pending professional review.",
+   "no_grid": "Room {id}: no grid within the limit gives at least {e_min} lx with a ratio of at most {ratio}; use a luminaire with more flux or check the height and the criteria.",
+   "route_below_minimum": "Room {id}, route {route}: the minimum illuminance ({min} lx) does not reach the required ({required} lx)."
+  },
+  "clauses": {
+   "purpose": "This document calculates the emergency lighting of the example installation. The input data are fictitious.",
+   "conclusions": "The results depend on values that are subject to professional review; no agent approves engineering.",
+   "references": [
+    "Design data of the example project.",
+    "Maker data declared in the luminaire catalogue."
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "luminaires",
+  "version": "1.0.0",
+  "title": "Luminaire catalogue",
+  "question": "Which luminaires does the design use and what do they emit?",
+  "entry_point": "lightingharness.modules.luminaires.module:LuminairesModule",
+  "template": "template.es.md",
+  "requires": [],
+  "publishes": ["luminaire.catalogue", "luminaire.model_count"],
+  "delivery": {"es": ["Luminarias", "Luminarias"], "en": ["Luminaires", "Luminaires"]}
+}

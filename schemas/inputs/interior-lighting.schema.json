@@ -1,0 +1,358 @@
+{
+ "title": "Inputs of interior-lighting",
+ "type": "object",
+ "properties": {
+  "output_text": {
+   "type": "object",
+   "properties": {
+    "clauses": {
+     "type": "object",
+     "properties": {
+      "conclusions": {
+       "type": "string"
+      },
+      "purpose": {
+       "type": "string"
+      },
+      "references": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "conclusions",
+      "purpose",
+      "references"
+     ],
+     "additionalProperties": false
+    },
+    "messages": {
+     "type": "object",
+     "properties": {
+      "below_target": {
+       "type": "string"
+      },
+      "cu_above_one": {
+       "type": "string"
+      },
+      "cu_out_of_range": {
+       "type": "string"
+      },
+      "pending_review": {
+       "type": "string"
+      },
+      "spacing_exceeds": {
+       "type": "string"
+      },
+      "spacing_tolerated": {
+       "type": "string"
+      },
+      "ugr_does_not_meet": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "below_target",
+      "cu_above_one",
+      "cu_out_of_range",
+      "pending_review",
+      "spacing_exceeds",
+      "spacing_tolerated",
+      "ugr_does_not_meet"
+     ],
+     "additionalProperties": false
+    },
+    "words": {
+     "type": "object",
+     "properties": {
+      "approved": {
+       "type": "string"
+      },
+      "axis_length": {
+       "type": "string"
+      },
+      "axis_width": {
+       "type": "string"
+      },
+      "does_not_meet": {
+       "type": "string"
+      },
+      "given_luminaire": {
+       "type": "string"
+      },
+      "given_room": {
+       "type": "string"
+      },
+      "lumen": {
+       "type": "string"
+      },
+      "meets": {
+       "type": "string"
+      },
+      "no": {
+       "type": "string"
+      },
+      "not_verifiable": {
+       "type": "string"
+      },
+      "pending": {
+       "type": "string"
+      },
+      "spacing_exceeds": {
+       "type": "string"
+      },
+      "spacing_not_checked": {
+       "type": "string"
+      },
+      "spacing_ok": {
+       "type": "string"
+      },
+      "spacing_within_tolerance": {
+       "type": "string"
+      },
+      "table_exact": {
+       "type": "string"
+      },
+      "table_interpolated_axis": {
+       "type": "string"
+      },
+      "table_interpolated_reflectance": {
+       "type": "string"
+      },
+      "table_out_of_range": {
+       "type": "string"
+      },
+      "yes": {
+       "type": "string"
+      },
+      "zonal": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "approved",
+      "axis_length",
+      "axis_width",
+      "does_not_meet",
+      "given_luminaire",
+      "given_room",
+      "lumen",
+      "meets",
+      "no",
+      "not_verifiable",
+      "pending",
+      "spacing_exceeds",
+      "spacing_not_checked",
+      "spacing_ok",
+      "spacing_within_tolerance",
+      "table_exact",
+      "table_interpolated_axis",
+      "table_interpolated_reflectance",
+      "table_out_of_range",
+      "yes",
+      "zonal"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "clauses",
+    "messages",
+    "words"
+   ],
+   "additionalProperties": false
+  },
+  "rooms": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "cu": {
+      "type": "number"
+     },
+     "height_m": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "index_formula": {
+      "type": "string"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "luminaire": {
+      "type": "string"
+     },
+     "maintenance": {
+      "type": "number"
+     },
+     "method": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "operating_hours": {
+      "type": "number"
+     },
+     "positions": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "tag": {
+         "type": "string"
+        },
+        "x_m": {
+         "type": "number"
+        },
+        "y_m": {
+         "type": "number"
+        },
+        "z_m": {
+         "type": "number"
+        }
+       },
+       "additionalProperties": false,
+       "required": [
+        "x_m",
+        "y_m"
+       ]
+      }
+     },
+     "reflectances": {
+      "type": "object",
+      "properties": {
+       "ceiling": {
+        "type": "number"
+       },
+       "floor": {
+        "type": "number"
+       },
+       "walls": {
+        "type": "number"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "ceiling",
+       "floor",
+       "walls"
+      ]
+     },
+     "review": {
+      "type": "string"
+     },
+     "spacing_ratio": {
+      "type": "number"
+     },
+     "suspension_m": {
+      "type": "number"
+     },
+     "suspension_mode": {
+      "type": "string"
+     },
+     "target_lux": {
+      "type": "number"
+     },
+     "target_source": {
+      "type": "string"
+     },
+     "ugr_calculated": {
+      "type": "number"
+     },
+     "ugr_limit": {
+      "type": "number"
+     },
+     "width_m": {
+      "type": "number"
+     },
+     "work_plane_m": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "height_m",
+     "id",
+     "index_formula",
+     "length_m",
+     "luminaire",
+     "maintenance",
+     "method",
+     "name",
+     "reflectances",
+     "review",
+     "suspension_m",
+     "target_lux",
+     "target_source",
+     "width_m",
+     "work_plane_m"
+    ]
+   }
+  },
+  "settings": {
+   "type": "object",
+   "properties": {
+    "cu_match_tolerance": {
+     "type": "number"
+    },
+    "cu_warn_above": {
+     "type": "number"
+    },
+    "enforce_max_steps": {
+     "type": "number"
+    },
+    "enforce_spacing": {
+     "type": "boolean"
+    },
+    "idw_power": {
+     "type": "number"
+    },
+    "spacing_tolerance": {
+     "type": "number"
+    },
+    "suspension_fractions": {
+     "type": "object",
+     "properties": {
+      "auto_min": {
+       "type": "number"
+      },
+      "auto_optimal": {
+       "type": "number"
+      }
+     },
+     "required": [
+      "auto_min",
+      "auto_optimal"
+     ],
+     "additionalProperties": false
+    },
+    "tag_prefix": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "cu_match_tolerance",
+    "cu_warn_above",
+    "enforce_max_steps",
+    "enforce_spacing",
+    "idw_power",
+    "spacing_tolerance",
+    "suspension_fractions",
+    "tag_prefix"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "output_text",
+  "rooms",
+  "settings"
+ ],
+ "additionalProperties": false
+}

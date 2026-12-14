@@ -1,0 +1,19 @@
+{
+ "id": "D351-79",
+ "title": "Decree 351/79, regulation of Law 19587, chapter 12 Lighting and colour, Annex IV",
+ "jurisdiction": "AR",
+ "edition": "1979 (current text to be verified)",
+ "based_on": "IRAM-AADL J 20-06 (according to the decree itself)",
+ "review": "pending",
+ "source": {
+  "file": null,
+  "pages": [],
+  "note": "The source of EPC-291 gives the clause but not the file or the page. A person must supply them before any value is approved or used."
+ },
+ "origin": "migrated from EPC-291 (docs/adr/0006-port-from-epc-291.md)",
+ "use": "Reference only. No module reads it: a module takes its target from its inputs, and a person approves each value first.",
+ "notes": [
+  "Values and clauses are summarised without copying the text of the standard.",
+  "Industrial rows of Table 2 are not loaded (hundreds of rows: load them in batches after confirming the scope)."
+ ]
+}

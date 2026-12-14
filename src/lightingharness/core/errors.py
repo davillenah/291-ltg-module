@@ -51,3 +51,7 @@ class ProjectError(HarnessError):
 
 class QuestionnaireError(HarnessError):
     """A question of the council or an answer of the user is invalid."""
+
+
+class CalculationError(HarnessError):
+    """A calculation cannot be carried out with the data it was given (impossible geometry, no solution)."""

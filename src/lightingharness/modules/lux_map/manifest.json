@@ -1,0 +1,12 @@
+{
+  "id": "lux-map",
+  "version": "1.0.0",
+  "title": "Lux map",
+  "question": "How is the direct illuminance distributed over the work plane of each interior room?",
+  "entry_point": "lightingharness.modules.lux_map.module:LuxMapModule",
+  "template": "template.es.md",
+  "requires": ["luminaire.catalogue", "interior.rooms"],
+  "publishes": ["luxmap.rooms_computed", "luxmap.all_uniform", "luxmap.worst_min_over_avg"],
+  "may_omit": ["luxmap.worst_min_over_avg"],
+  "delivery": {"es": ["Mapa de iluminancias", "Mapa de iluminancias"], "en": ["Lux map", "Lux map"]}
+}

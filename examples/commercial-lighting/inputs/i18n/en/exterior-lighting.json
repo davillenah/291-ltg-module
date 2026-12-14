@@ -1,0 +1,34 @@
+{
+ "areas": [
+  {
+   "name": "Example yard",
+   "target_source": "example criterion, fictitious"
+  },
+  {
+   "name": "Example car park",
+   "target_source": "example criterion, fictitious"
+  }
+ ],
+ "output_text": {
+  "words": {
+   "yes": "Yes",
+   "no": "No",
+   "approved": "Approved",
+   "pending": "Pending review"
+  },
+  "messages": {
+   "pending_review": "The values of area {id} are pending professional review.",
+   "beam_utilisation_low": "Area {id}: the beam utilisation ({value}) is below {limit}; a narrower beam or other aiming may be cheaper.",
+   "beam_utilisation_high": "Area {id}: the beam utilisation ({value}) is above {limit}; the beam is probably too narrow.",
+   "below_target": "Area {id}: the average illuminance ({average} lx) does not reach the target ({target} lx)."
+  },
+  "clauses": {
+   "purpose": "This document calculates the exterior lighting of the example installation. The input data are fictitious.",
+   "conclusions": "The results depend on values that are subject to professional review; no agent approves engineering.",
+   "references": [
+    "Design data of the example project.",
+    "Maker data declared in the luminaire catalogue."
+   ]
+  }
+ }
+}

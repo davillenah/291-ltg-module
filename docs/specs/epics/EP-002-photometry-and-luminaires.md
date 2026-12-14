@@ -13,9 +13,9 @@ Hold luminaire data as one JSON per model, ready to calculate with.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] Luminaire data schema.
-- [ ] Photometric file reader.
-- [ ] Catalogue of fictitious luminaires for examples.
+- [x] Luminaire data schema (`luminaires` module).
+- [ ] Photometric file reader. (intensity interpolation done in `shared/photometry.py`; file reading open, CHG-004)
+- [x] Catalogue of fictitious luminaires for examples (`examples/commercial-lighting`).
 
 ## Source in EPC-291
 calculation/lighting (photometry). Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

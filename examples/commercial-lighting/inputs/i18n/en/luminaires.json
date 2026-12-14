@@ -1,0 +1,35 @@
+{
+ "luminaires": [
+  {
+   "name": "Example 2-lamp luminaire"
+  },
+  {
+   "name": "Example 1-lamp panel"
+  },
+  {
+   "name": "Example floodlight"
+  },
+  {
+   "name": "Example emergency luminaire"
+  }
+ ],
+ "output_text": {
+  "words": {
+   "yes": "Yes",
+   "no": "No"
+  },
+  "messages": {
+   "output_ratio_above_limit": "The intensity table of luminaire {id} emits {percent}% of the flux of its lamps: check the values and their unit (cd per klm).",
+   "no_photometry": "Luminaire {id} has no intensity table: its lux map cannot be calculated.",
+   "duplicated_id": "Code {id} is used twice."
+  },
+  "clauses": {
+   "purpose": "This document calculates the luminaire catalogue of the example installation. The input data are fictitious.",
+   "conclusions": "The results depend on values that are subject to professional review; no agent approves engineering.",
+   "references": [
+    "Design data of the example project.",
+    "Maker data declared in the luminaire catalogue."
+   ]
+  }
+ }
+}

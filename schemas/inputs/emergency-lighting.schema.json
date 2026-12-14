@@ -1,0 +1,203 @@
+{
+ "title": "Inputs of emergency-lighting",
+ "type": "object",
+ "properties": {
+  "output_text": {
+   "type": "object",
+   "properties": {
+    "clauses": {
+     "type": "object",
+     "properties": {
+      "conclusions": {
+       "type": "string"
+      },
+      "purpose": {
+       "type": "string"
+      },
+      "references": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "conclusions",
+      "purpose",
+      "references"
+     ],
+     "additionalProperties": false
+    },
+    "messages": {
+     "type": "object",
+     "properties": {
+      "no_grid": {
+       "type": "string"
+      },
+      "pending_review": {
+       "type": "string"
+      },
+      "route_below_minimum": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "no_grid",
+      "pending_review",
+      "route_below_minimum"
+     ],
+     "additionalProperties": false
+    },
+    "words": {
+     "type": "object",
+     "properties": {
+      "approved": {
+       "type": "string"
+      },
+      "no": {
+       "type": "string"
+      },
+      "pending": {
+       "type": "string"
+      },
+      "yes": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "approved",
+      "no",
+      "pending",
+      "yes"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "clauses",
+    "messages",
+    "words"
+   ],
+   "additionalProperties": false
+  },
+  "rooms": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "band_m": {
+      "type": "number"
+     },
+     "criteria_source": {
+      "type": "string"
+     },
+     "e_min_lux": {
+      "type": "number"
+     },
+     "height_m": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "luminaire": {
+      "type": "string"
+     },
+     "maintenance": {
+      "type": "number"
+     },
+     "name": {
+      "type": "string"
+     },
+     "ratio_max": {
+      "type": "number"
+     },
+     "review": {
+      "type": "string"
+     },
+     "routes": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "end": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         }
+        },
+        "id": {
+         "type": "string"
+        },
+        "start": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         }
+        }
+       },
+       "required": [
+        "end",
+        "id",
+        "start"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "step_m": {
+      "type": "number"
+     },
+     "width_m": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "band_m",
+     "criteria_source",
+     "e_min_lux",
+     "height_m",
+     "id",
+     "length_m",
+     "luminaire",
+     "maintenance",
+     "name",
+     "ratio_max",
+     "review",
+     "routes",
+     "step_m",
+     "width_m"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "settings": {
+   "type": "object",
+   "properties": {
+    "n_max": {
+     "type": "number"
+    },
+    "spacing_ratio_max": {
+     "type": "number"
+    },
+    "tag_prefix": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "n_max",
+    "spacing_ratio_max",
+    "tag_prefix"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "output_text",
+  "rooms",
+  "settings"
+ ],
+ "additionalProperties": false
+}

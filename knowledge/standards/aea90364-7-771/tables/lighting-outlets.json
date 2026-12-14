@@ -1,0 +1,167 @@
+{
+ "id": "lighting-outlets",
+ "standard": "AEA-90364-7-771",
+ "review": "pending",
+ "source": {
+  "file": null,
+  "pages": [
+   36,
+   37,
+   41,
+   42,
+   43,
+   177
+  ],
+  "note": "Printed page numbers of the edition. The source of EPC-291 does not name the file; a person confirms it and the values."
+ },
+ "title": "Lighting outlets: stairs, fans, wet locations, classrooms, exterior access doors and density in stores",
+ "keywords": [
+  "lighting",
+  "outlets",
+  "stairs",
+  "ramps",
+  "fans",
+  "wet locations",
+  "SELV",
+  "classrooms",
+  "louver",
+  "stores",
+  "density",
+  "exterior"
+ ],
+ "rows": [
+  {
+   "id": "iluminacion.escaleras_una_boca_cada_5m",
+   "topic": "Lighting of stairs and ramps",
+   "rule": "Stairs and ramps have at least one general-use lighting outlet every 5 m of length or fraction, or at each landing.",
+   "applies_to": [
+    "dwellings",
+    "offices",
+    "premises"
+   ],
+   "parameters": {
+    "distancia_max_entre_bocas_m": 5
+   },
+   "clause": "771.8.5 g)",
+   "printed_page": 42
+  },
+  {
+   "id": "iluminacion.ventiladores_cuentan_como_boca",
+   "topic": "Ceiling fans and extractors",
+   "rule": "Ceiling fans and extractors may be connected to lighting circuits and count as one lighting outlet.",
+   "applies_to": [
+    "dwellings",
+    "offices",
+    "premises"
+   ],
+   "parameters": {
+    "bocas_computadas": 1
+   },
+   "clause": "771.8.5 c)",
+   "printed_page": 42
+  },
+  {
+   "id": "iluminacion.mbts_comando_ambientes_mojados",
+   "topic": "Control in wet locations",
+   "rule": "Control circuits in wet locations (including cistern and elevated tanks) are supplied at extra-low voltage without earthing (SELV).",
+   "applies_to": [
+    "dwellings",
+    "offices",
+    "premises"
+   ],
+   "parameters": {
+    "alimentacion": "MBTS"
+   },
+   "clause": "771.8.5 l)",
+   "printed_page": 43
+  },
+  {
+   "id": "iluminacion.escuelas_louver",
+   "topic": "Classroom luminaires",
+   "rule": "Classroom luminaires carry no exposed lamps: translucent cover or protective louver.",
+   "applies_to": [
+    "educational buildings"
+   ],
+   "parameters": {},
+   "clause": "771.8.4 i)",
+   "printed_page": 41
+  },
+  {
+   "id": "iluminacion.luminarias_puertas_acceso_2_5m",
+   "topic": "Access to equipment in luminaires and supports",
+   "rule": "Access doors to electrical equipment lower than 2.50 m above the floor are closed with a special key or a tool.",
+   "applies_to": [
+    "exterior lighting"
+   ],
+   "parameters": {
+    "altura_umbral_m": 2.5
+   },
+   "clause": "771-B.8.2.1",
+   "printed_page": 177
+  },
+  {
+   "id": "iluminacion.deposito_densidad_minimo",
+   "topic": "Lighting outlets in stores (minimum grade)",
+   "rule": "General room of stores or industries handling non-flammable substances: one general-use outlet per 15 m2 with luminaires at 2.5-3.5 m, per 25 m2 at 3.5-5 m and per 35 m2 above 5 m, with a minimum of 2 outlets.",
+   "applies_to": [
+    "stores and non-flammable industries"
+   ],
+   "parameters": {
+    "m2_per_outlet_height_2_5_to_3_5": 15,
+    "m2_per_outlet_height_3_5_to_5": 25,
+    "m2_per_outlet_height_above_5": 35,
+    "minimum_outlets": 2
+   },
+   "clause": "771.8.3.3.3.1",
+   "printed_page": 36
+  },
+  {
+   "id": "iluminacion.deposito_densidad_medio",
+   "topic": "Lighting outlets in stores (medium grade)",
+   "rule": "General room of stores or industries handling non-flammable substances: one general-use outlet per 15 m2 with luminaires at 2.5-3.5 m, per 32 m2 at 3.5-5 m and per 55 m2 above 5 m, with a minimum of 8 outlets.",
+   "applies_to": [
+    "stores and non-flammable industries"
+   ],
+   "parameters": {
+    "m2_per_outlet_height_2_5_to_3_5": 15,
+    "m2_per_outlet_height_3_5_to_5": 32,
+    "m2_per_outlet_height_above_5": 55,
+    "minimum_outlets": 8
+   },
+   "clause": "771.8.3.3.3.2",
+   "printed_page": 36
+  },
+  {
+   "id": "iluminacion.deposito_densidad_elevado",
+   "topic": "Lighting outlets in stores (high grade)",
+   "rule": "General room of stores or industries handling non-flammable substances: one general-use outlet per 15 m2 with luminaires at 2.5-3.5 m, per 32 m2 at 3.5-5 m and per 55 m2 above 5 m, with a minimum of 36 outlets.",
+   "applies_to": [
+    "stores and non-flammable industries"
+   ],
+   "parameters": {
+    "m2_per_outlet_height_2_5_to_3_5": 15,
+    "m2_per_outlet_height_3_5_to_5": 32,
+    "m2_per_outlet_height_above_5": 55,
+    "minimum_outlets": 36
+   },
+   "clause": "771.8.3.3.3.3",
+   "printed_page": 37
+  },
+  {
+   "id": "iluminacion.deposito_densidad_superior",
+   "topic": "Lighting outlets in stores (higher grade)",
+   "rule": "General room of stores or industries handling non-flammable substances: one general-use outlet per 15 m2 with luminaires at 2.5-3.5 m, per 32 m2 at 3.5-5 m and per 55 m2 above 5 m, with a minimum of 90 outlets.",
+   "applies_to": [
+    "stores and non-flammable industries"
+   ],
+   "parameters": {
+    "m2_per_outlet_height_2_5_to_3_5": 15,
+    "m2_per_outlet_height_3_5_to_5": 32,
+    "m2_per_outlet_height_above_5": 55,
+    "minimum_outlets": 90
+   },
+   "clause": "771.8.3.3.3.4",
+   "printed_page": 37
+  }
+ ]
+}

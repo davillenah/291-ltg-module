@@ -1,0 +1,166 @@
+{
+ "settings": {
+  "spacing_tolerance": 0.1,
+  "enforce_spacing": false,
+  "enforce_max_steps": 200,
+  "idw_power": 2,
+  "cu_match_tolerance": 0.005,
+  "cu_warn_above": 1.0,
+  "tag_prefix": "LU-",
+  "suspension_fractions": {
+   "auto_min": 0.6666666667,
+   "auto_optimal": 0.8
+  }
+ },
+ "rooms": [
+  {
+   "id": "R-01",
+   "name": "Aula de ejemplo",
+   "width_m": 4.0,
+   "length_m": 6.0,
+   "height_m": 2.6,
+   "work_plane_m": 0.85,
+   "suspension_m": 0.0,
+   "luminaire": "LD-01",
+   "method": "lumen",
+   "index_formula": "direct",
+   "target_lux": 300,
+   "target_source": "criterio de ejemplo, ficticio",
+   "maintenance": 0.8,
+   "reflectances": {
+    "ceiling": 0.7,
+    "walls": 0.5,
+    "floor": 0.2
+   },
+   "review": "pending",
+   "cu": 0.97,
+   "spacing_ratio": 1.6,
+   "operating_hours": 2000
+  },
+  {
+   "id": "R-02",
+   "name": "Oficina de ejemplo",
+   "width_m": 5.0,
+   "length_m": 8.0,
+   "height_m": 3.0,
+   "work_plane_m": 0.85,
+   "suspension_m": 0.0,
+   "luminaire": "LD-02",
+   "method": "zonal",
+   "index_formula": "direct",
+   "target_lux": 500,
+   "target_source": "criterio de ejemplo, ficticio",
+   "maintenance": 0.8,
+   "reflectances": {
+    "ceiling": 0.7,
+    "walls": 0.5,
+    "floor": 0.2
+   },
+   "review": "pending",
+   "ugr_limit": 19,
+   "ugr_calculated": 17.5
+  },
+  {
+   "id": "R-03",
+   "name": "Pasillo de ejemplo",
+   "width_m": 2.4,
+   "length_m": 12.0,
+   "height_m": 2.8,
+   "work_plane_m": 0.85,
+   "suspension_m": 0.0,
+   "luminaire": "LD-02",
+   "method": "lumen",
+   "index_formula": "direct",
+   "target_lux": 100,
+   "target_source": "criterio de ejemplo, ficticio",
+   "maintenance": 0.8,
+   "reflectances": {
+    "ceiling": 0.7,
+    "walls": 0.5,
+    "floor": 0.2
+   },
+   "review": "pending"
+  },
+  {
+   "id": "R-04",
+   "name": "Sala con luminarias dibujadas",
+   "width_m": 4.0,
+   "length_m": 5.0,
+   "height_m": 3.2,
+   "work_plane_m": 0.85,
+   "suspension_m": 0.0,
+   "luminaire": "LD-01",
+   "method": "lumen",
+   "index_formula": "direct",
+   "target_lux": 200,
+   "target_source": "criterio de ejemplo, ficticio",
+   "maintenance": 0.8,
+   "reflectances": {
+    "ceiling": 0.7,
+    "walls": 0.5,
+    "floor": 0.2
+   },
+   "review": "pending",
+   "cu": 0.85,
+   "suspension_mode": "auto_optimal",
+   "positions": [
+    {
+     "x_m": 1.0,
+     "y_m": 1.0,
+     "tag": "LU-D01"
+    },
+    {
+     "x_m": 3.0,
+     "y_m": 1.0
+    },
+    {
+     "x_m": 2.0,
+     "y_m": 3.5,
+     "z_m": 2.9
+    }
+   ]
+  }
+ ],
+ "output_text": {
+  "words": {
+   "yes": "Sí",
+   "no": "No",
+   "meets": "Cumple",
+   "does_not_meet": "No cumple",
+   "not_verifiable": "No verificable",
+   "approved": "Aprobado",
+   "pending": "Pendiente de revisión",
+   "axis_length": "longitudinal",
+   "axis_width": "transversal",
+   "spacing_ok": "correcta",
+   "spacing_within_tolerance": "dentro de la tolerancia",
+   "spacing_exceeds": "excede",
+   "spacing_not_checked": "una sola luminaria",
+   "lumen": "Flujo",
+   "zonal": "Zonal",
+   "given_room": "dado en el local",
+   "given_luminaire": "dado en la luminaria",
+   "table_exact": "tabla, valor exacto",
+   "table_interpolated_axis": "tabla, interpolado en el eje",
+   "table_interpolated_reflectance": "tabla, interpolado entre reflectancias",
+   "table_out_of_range": "tabla, fuera de rango"
+  },
+  "messages": {
+   "pending_review": "Los valores del local {id} están pendientes de revisión profesional.",
+   "spacing_exceeds": "Local {id}: la separación {axis} ({spacing} m) excede el máximo de {limit} m; la luz no será uniforme.",
+   "spacing_tolerated": "Local {id}: la separación {axis} ({spacing} m) supera el máximo de {limit} m pero queda dentro de la tolerancia.",
+   "cu_above_one": "Local {id}: el coeficiente de utilización ({value}) supera el valor de aviso: confirme el dato con el fabricante.",
+   "cu_out_of_range": "Local {id}: el índice del local queda fuera de la tabla de la luminaria; se mantiene la fila más próxima y no se extrapola.",
+   "ugr_does_not_meet": "Local {id}: el UGR calculado ({calculated}) supera el límite ({limit}).",
+   "below_target": "Local {id}: la iluminancia media ({average} lx) no alcanza el objetivo ({target} lx)."
+  },
+  "clauses": {
+   "purpose": "Este documento calcula la iluminación interior de la instalación de ejemplo. Los datos de entrada son ficticios.",
+   "conclusions": "Los resultados dependen de valores sujetos a revisión profesional; ningún agente aprueba la ingeniería.",
+   "references": [
+    "Datos de diseño del proyecto de ejemplo.",
+    "Datos del fabricante declarados en el catálogo de luminarias."
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "id": "example-commercial-lighting",
+ "discipline": "lighting",
+ "system_type": "commercial",
+ "synthetic_data": true,
+ "modules": [
+  "luminaires",
+  "interior-lighting",
+  "lux-map",
+  "exterior-lighting",
+  "emergency-lighting"
+ ],
+ "publish": {}
+}

@@ -1,0 +1,28 @@
+{
+ "standard": "D351-79",
+ "review": "pending",
+ "source": {
+  "file": null,
+  "pages": [],
+  "note": "The source of EPC-291 gives the clause but not the file or the page. A person must supply them before any value is approved or used."
+ },
+ "id": "annex-iv-uniformity",
+ "title": "Annex IV, 1: minimum ratio between minimum and average illuminance in general lighting",
+ "keywords": [
+  "uniformity",
+  "minimum",
+  "average",
+  "ratio",
+  "general lighting"
+ ],
+ "clause": "Annex IV, 1 (general lighting)",
+ "rows": [
+  {
+   "id": "D351-AIV-uniformidad",
+   "summary": "Minimum ratio between minimum and average illuminance.",
+   "value": 0.5,
+   "unit": "ratio"
+  }
+ ],
+ "verify_clause": true
+}

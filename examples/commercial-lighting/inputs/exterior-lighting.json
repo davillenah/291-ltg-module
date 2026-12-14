@@ -1,0 +1,54 @@
+{
+ "settings": {
+  "beam_utilisation_low": 0.6,
+  "beam_utilisation_high": 0.9,
+  "tag_prefix": "LX-"
+ },
+ "areas": [
+  {
+   "id": "A-01",
+   "name": "Patio de ejemplo",
+   "area_m2": 400,
+   "luminaire": "LX-01",
+   "target_lux": 20,
+   "target_source": "criterio de ejemplo, ficticio",
+   "maintenance": 0.85,
+   "beam_utilisation": 0.75,
+   "review": "pending",
+   "operating_hours": 4000
+  },
+  {
+   "id": "A-02",
+   "name": "Estacionamiento de ejemplo",
+   "area_m2": 900,
+   "luminaire": "LX-01",
+   "target_lux": 10,
+   "target_source": "criterio de ejemplo, ficticio",
+   "maintenance": 0.85,
+   "beam_utilisation": 0.55,
+   "review": "pending"
+  }
+ ],
+ "output_text": {
+  "words": {
+   "yes": "Sí",
+   "no": "No",
+   "approved": "Aprobado",
+   "pending": "Pendiente de revisión"
+  },
+  "messages": {
+   "pending_review": "Los valores del área {id} están pendientes de revisión profesional.",
+   "beam_utilisation_low": "Área {id}: el aprovechamiento del haz ({value}) es menor que {limit}; un haz más estrecho u otro apuntamiento puede ser más económico.",
+   "beam_utilisation_high": "Área {id}: el aprovechamiento del haz ({value}) supera {limit}; el haz es probablemente demasiado estrecho.",
+   "below_target": "Área {id}: la iluminancia media ({average} lx) no alcanza el objetivo ({target} lx)."
+  },
+  "clauses": {
+   "purpose": "Este documento calcula la iluminación exterior de la instalación de ejemplo. Los datos de entrada son ficticios.",
+   "conclusions": "Los resultados dependen de valores sujetos a revisión profesional; ningún agente aprueba la ingeniería.",
+   "references": [
+    "Datos de diseño del proyecto de ejemplo.",
+    "Datos del fabricante declarados en el catálogo de luminarias."
+   ]
+  }
+ }
+}

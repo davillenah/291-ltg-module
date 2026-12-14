@@ -1,0 +1,180 @@
+{
+ "title": "Inputs of lux-map",
+ "type": "object",
+ "properties": {
+  "output_text": {
+   "type": "object",
+   "properties": {
+    "clauses": {
+     "type": "object",
+     "properties": {
+      "conclusions": {
+       "type": "string"
+      },
+      "purpose": {
+       "type": "string"
+      },
+      "references": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "conclusions",
+      "purpose",
+      "references"
+     ],
+     "additionalProperties": false
+    },
+    "messages": {
+     "type": "object",
+     "properties": {
+      "direct_check_failed": {
+       "type": "string"
+      },
+      "figure_caption": {
+       "type": "string"
+      },
+      "max_over_avg": {
+       "type": "string"
+      },
+      "max_over_min": {
+       "type": "string"
+      },
+      "min_over_avg": {
+       "type": "string"
+      },
+      "no_photometry": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "direct_check_failed",
+      "figure_caption",
+      "max_over_avg",
+      "max_over_min",
+      "min_over_avg",
+      "no_photometry"
+     ],
+     "additionalProperties": false
+    },
+    "words": {
+     "type": "object",
+     "properties": {
+      "no": {
+       "type": "string"
+      },
+      "not_computed": {
+       "type": "string"
+      },
+      "yes": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "no",
+      "not_computed",
+      "yes"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "clauses",
+    "messages",
+    "words"
+   ],
+   "additionalProperties": false
+  },
+  "settings": {
+   "type": "object",
+   "properties": {
+    "colour_scale": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "color": {
+        "type": "string"
+       },
+       "ratio": {
+        "type": "number"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "color",
+       "ratio"
+      ]
+     }
+    },
+    "contours": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "color": {
+        "type": "string"
+       },
+       "ratio": {
+        "type": "number"
+       },
+       "weight": {
+        "type": "number"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "color",
+       "ratio",
+       "weight"
+      ]
+     }
+    },
+    "direct_factor": {
+     "type": "number"
+    },
+    "max_over_avg": {
+     "type": "number"
+    },
+    "max_over_min": {
+     "type": "number"
+    },
+    "max_points": {
+     "type": "number"
+    },
+    "min_over_avg": {
+     "type": "number"
+    },
+    "step_m": {
+     "type": "number"
+    },
+    "ticks": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     }
+    }
+   },
+   "required": [
+    "colour_scale",
+    "contours",
+    "direct_factor",
+    "max_over_avg",
+    "max_over_min",
+    "max_points",
+    "min_over_avg",
+    "step_m",
+    "ticks"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "output_text",
+  "settings"
+ ],
+ "additionalProperties": false
+}

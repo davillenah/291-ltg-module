@@ -1,0 +1,87 @@
+{
+ "settings": {
+  "step_m": 0.5,
+  "max_points": 2500,
+  "min_over_avg": 0.3333333333,
+  "max_over_avg": 3.0,
+  "max_over_min": 10.0,
+  "direct_factor": 0.9,
+  "colour_scale": [
+   {
+    "ratio": 0.0,
+    "color": "#2b1d8f"
+   },
+   {
+    "ratio": 0.3,
+    "color": "#2a6bd9"
+   },
+   {
+    "ratio": 0.6,
+    "color": "#27bfc4"
+   },
+   {
+    "ratio": 0.85,
+    "color": "#5fd16a"
+   },
+   {
+    "ratio": 1.0,
+    "color": "#d4e84a"
+   },
+   {
+    "ratio": 1.5,
+    "color": "#f6a623"
+   },
+   {
+    "ratio": 2.0,
+    "color": "#e3361f"
+   }
+  ],
+  "contours": [
+   {
+    "ratio": 0.5,
+    "color": "#111111",
+    "weight": 0.5
+   },
+   {
+    "ratio": 1.0,
+    "color": "#000000",
+    "weight": 1.6
+   },
+   {
+    "ratio": 1.5,
+    "color": "#111111",
+    "weight": 0.5
+   }
+  ],
+  "ticks": [
+   0.0,
+   0.5,
+   1.0,
+   1.5,
+   2.0
+  ]
+ },
+ "output_text": {
+  "words": {
+   "yes": "Sí",
+   "no": "No",
+   "not_computed": "no calculado"
+  },
+  "messages": {
+   "no_photometry": "Local {id}: la luminaria {luminaire} no trae tabla de intensidades; no se calculó el mapa.",
+   "min_over_avg": "Local {id}: la relación mínima/media ({value}) es menor que {limit}: la zona más oscura es demasiado oscura.",
+   "max_over_avg": "Local {id}: la relación máxima/media ({value}) supera {limit}: hay zonas brillantes.",
+   "max_over_min": "Local {id}: la relación máxima/mínima ({value}) supera {limit}: contraste fuerte entre zonas.",
+   "direct_check_failed": "Local {id}: la media directa ({direct} lx) no alcanza el mínimo aceptable ({minimum} lx); la media del método del flujo y el cálculo punto por punto no concuerdan.",
+   "figure_caption": "Figura {number}. Mapa de iluminancia mantenida del local {room}."
+  },
+  "clauses": {
+   "purpose": "Este documento calcula el mapa de iluminancias de la instalación de ejemplo. Los datos de entrada son ficticios.",
+   "conclusions": "Los resultados dependen de valores sujetos a revisión profesional; ningún agente aprueba la ingeniería.",
+   "references": [
+    "Datos de diseño del proyecto de ejemplo.",
+    "Datos del fabricante declarados en el catálogo de luminarias."
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "settings": {
+  "n_max": 60,
+  "spacing_ratio_max": 1.5,
+  "tag_prefix": "LE-"
+ },
+ "rooms": [
+  {
+   "id": "E-01",
+   "name": "Sala de ejemplo",
+   "width_m": 6.0,
+   "length_m": 10.0,
+   "height_m": 3.0,
+   "luminaire": "LE-01",
+   "e_min_lux": 0.5,
+   "ratio_max": 40,
+   "maintenance": 0.8,
+   "band_m": 0.5,
+   "step_m": 0.5,
+   "criteria_source": "criterio de ejemplo, ficticio",
+   "review": "pending",
+   "routes": [
+    {
+     "id": "V-01",
+     "start": [
+      0.5,
+      3.0
+     ],
+     "end": [
+      9.5,
+      3.0
+     ]
+    }
+   ]
+  }
+ ],
+ "output_text": {
+  "words": {
+   "yes": "Sí",
+   "no": "No",
+   "approved": "Aprobado",
+   "pending": "Pendiente de revisión"
+  },
+  "messages": {
+   "pending_review": "Los criterios del local {id} están pendientes de revisión profesional.",
+   "no_grid": "Local {id}: ninguna cuadrícula dentro del límite da {e_min} lx como mínimo con una relación de {ratio} como máximo; use una luminaria con más flujo o revise la altura y los criterios.",
+   "route_below_minimum": "Local {id}, vía {route}: la iluminancia mínima ({min} lx) no alcanza la exigida ({required} lx)."
+  },
+  "clauses": {
+   "purpose": "Este documento calcula la iluminación de emergencia de la instalación de ejemplo. Los datos de entrada son ficticios.",
+   "conclusions": "Los resultados dependen de valores sujetos a revisión profesional; ningún agente aprueba la ingeniería.",
+   "references": [
+    "Datos de diseño del proyecto de ejemplo.",
+    "Datos del fabricante declarados en el catálogo de luminarias."
+   ]
+  }
+ }
+}

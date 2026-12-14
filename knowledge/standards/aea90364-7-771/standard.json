@@ -1,0 +1,24 @@
+{
+ "id": "AEA-90364-7-771",
+ "title": "AEA 90364-7-771, low-voltage installations in dwellings, offices and premises: lighting outlets",
+ "jurisdiction": "AR",
+ "edition": "2006",
+ "review": "pending",
+ "source": {
+  "file": null,
+  "pages": [
+   36,
+   37,
+   41,
+   42,
+   43,
+   177
+  ],
+  "note": "Printed page numbers of the edition. The source of EPC-291 does not name the file; a person confirms it and the values."
+ },
+ "origin": "migrated from EPC-291 (docs/adr/0006-port-from-epc-291.md)",
+ "use": "Reference only. It is a rule about lighting outlets and circuits, shared with the electrical discipline, which reaches this harness only through the communication contract.",
+ "notes": [
+  "Summarised without copying the text of the standard."
+ ]
+}

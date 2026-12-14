@@ -1,0 +1,201 @@
+{
+ "title": "Inputs of luminaires",
+ "type": "object",
+ "properties": {
+  "luminaires": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "cu_table": {
+      "type": "object",
+      "properties": {
+       "axis": {
+        "type": "string"
+       },
+       "axis_values": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        }
+       },
+       "reflectances": {
+        "type": "array",
+        "items": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         }
+        }
+       },
+       "values": {
+        "type": "array",
+        "items": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         }
+        }
+       }
+      },
+      "required": [
+       "axis",
+       "axis_values",
+       "reflectances",
+       "values"
+      ],
+      "additionalProperties": false
+     },
+     "efficiency": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "lamp_flux_lm": {
+      "type": "number"
+     },
+     "lamps": {
+      "type": "number"
+     },
+     "name": {
+      "type": "string"
+     },
+     "photometry": {
+      "type": "object",
+      "properties": {
+       "gamma_deg": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        }
+       },
+       "intensity_cd_per_klm": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        }
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "gamma_deg",
+       "intensity_cd_per_klm"
+      ]
+     },
+     "power_w": {
+      "type": "number"
+     },
+     "spacing_ratio": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "efficiency",
+     "id",
+     "kind",
+     "lamp_flux_lm",
+     "lamps",
+     "name",
+     "power_w"
+    ]
+   }
+  },
+  "output_text": {
+   "type": "object",
+   "properties": {
+    "clauses": {
+     "type": "object",
+     "properties": {
+      "conclusions": {
+       "type": "string"
+      },
+      "purpose": {
+       "type": "string"
+      },
+      "references": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "conclusions",
+      "purpose",
+      "references"
+     ],
+     "additionalProperties": false
+    },
+    "messages": {
+     "type": "object",
+     "properties": {
+      "duplicated_id": {
+       "type": "string"
+      },
+      "no_photometry": {
+       "type": "string"
+      },
+      "output_ratio_above_limit": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "duplicated_id",
+      "no_photometry",
+      "output_ratio_above_limit"
+     ],
+     "additionalProperties": false
+    },
+    "words": {
+     "type": "object",
+     "properties": {
+      "no": {
+       "type": "string"
+      },
+      "yes": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "no",
+      "yes"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "clauses",
+    "messages",
+    "words"
+   ],
+   "additionalProperties": false
+  },
+  "settings": {
+   "type": "object",
+   "properties": {
+    "max_output_ratio": {
+     "type": "number"
+    },
+    "step_deg": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "max_output_ratio",
+    "step_deg"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "luminaires",
+  "output_text",
+  "settings"
+ ],
+ "additionalProperties": false
+}

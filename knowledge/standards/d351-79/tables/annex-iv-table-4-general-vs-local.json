@@ -1,0 +1,49 @@
+{
+ "standard": "D351-79",
+ "review": "pending",
+ "source": {
+  "file": null,
+  "pages": [],
+  "note": "The source of EPC-291 gives the clause but not the file or the page. A person must supply them before any value is approved or used."
+ },
+ "id": "annex-iv-table-4-general-vs-local",
+ "title": "Annex IV, Table 4: minimum general illuminance according to the local illuminance",
+ "keywords": [
+  "general lighting",
+  "local lighting",
+  "task lighting",
+  "table 4"
+ ],
+ "clause": "Annex IV, Table 4",
+ "columns": [
+  "local_lux",
+  "general_lux"
+ ],
+ "unit": "lx",
+ "rows": [
+  [
+   250,
+   125
+  ],
+  [
+   500,
+   250
+  ],
+  [
+   1000,
+   300
+  ],
+  [
+   2500,
+   500
+  ],
+  [
+   5000,
+   600
+  ],
+  [
+   10000,
+   700
+  ]
+ ]
+}

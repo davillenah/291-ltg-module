@@ -1,0 +1,11 @@
+{
+  "id": "exterior-lighting",
+  "version": "1.0.0",
+  "title": "Exterior lighting",
+  "question": "How many floodlights does each exterior area need to reach its maintained illuminance?",
+  "entry_point": "lightingharness.modules.exterior_lighting.module:ExteriorLightingModule",
+  "template": "template.es.md",
+  "requires": ["luminaire.catalogue"],
+  "publishes": ["exterior.luminaire_count", "exterior.installed_power_w", "exterior.all_comply"],
+  "delivery": {"es": ["Iluminación exterior", "Iluminación exterior"], "en": ["Exterior lighting", "Exterior lighting"]}
+}

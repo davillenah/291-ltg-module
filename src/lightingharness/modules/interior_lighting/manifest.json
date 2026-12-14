@@ -1,0 +1,11 @@
+{
+  "id": "interior-lighting",
+  "version": "1.0.0",
+  "title": "Interior lighting",
+  "question": "How many luminaires does each room need, where do they go and do they reach the maintained illuminance?",
+  "entry_point": "lightingharness.modules.interior_lighting.module:InteriorLightingModule",
+  "template": "template.es.md",
+  "requires": ["luminaire.catalogue"],
+  "publishes": ["interior.rooms", "interior.luminaire_count", "interior.installed_power_w", "interior.all_comply"],
+  "delivery": {"es": ["Iluminación interior", "Iluminación interior"], "en": ["Interior lighting", "Interior lighting"]}
+}

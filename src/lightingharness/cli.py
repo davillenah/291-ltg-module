@@ -21,6 +21,7 @@ from lightingharness.core.storage import read_json, read_text, write_json
 from lightingharness.knowledge.library import FOLDER as LIBRARY_FOLDER
 from lightingharness.knowledge.library import BLOCK_PAGES, Library
 from lightingharness.knowledge.standards import Standards
+from lightingharness.shared import photometric_file
 from lightingharness.knowledge.repository import STATUSES, KnowledgeBase
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -107,6 +108,9 @@ def build_parser():
     schemas.add_argument("project", help="project directory")
     check = commands.add_parser("validate", help="validate an exchange envelope or exchange file")
     check.add_argument("file")
+    reader = commands.add_parser("photometry", help="read an IES or LDT file into the intensity table of the inputs")
+    reader.add_argument("file")
+    reader.add_argument("--lamp-flux", type=float, help="total lamp flux in lm, when an IES file holds none")
     _add_library(commands)
     _add_standards(commands)
     for add_commands in (_add_council, _add_questionnaire):
@@ -281,6 +285,17 @@ def _standards(arguments):
         print(f"{name} {table['id']}: {table['title']} (p. {pages})")
 
 
+def _photometry(arguments):
+    path = Path(arguments.file)
+    kind = path.suffix.lower().lstrip(".")
+    try:
+        text = path.read_text(encoding="utf-8", errors="replace")
+    except OSError as error:
+        raise ProjectError(f"cannot read {path}: {error}") from error
+    table, info = photometric_file.parse(text, kind, arguments.lamp_flux)
+    print(json.dumps({"photometry": table, "info": info}, ensure_ascii=False, indent=1))
+
+
 def _knowledge(arguments):
     base = KnowledgeBase(arguments.file)
     if arguments.action == "search":
@@ -308,7 +323,7 @@ def _knowledge(arguments):
 
 
 HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "new": _new, "simulate": _simulate, "status": _status,
-            "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "knowledge": _knowledge,
+            "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "photometry": _photometry, "knowledge": _knowledge,
             "council": _council, "questionnaire": _questionnaire}
 
 

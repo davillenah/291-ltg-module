@@ -1,0 +1,6 @@
+{
+  "consumer": "cad-bim",
+  "description": "Luminaire positions and totals of the lighting design, for the drawing and BIM harness.",
+  "outputs": ["interior.rooms", "interior.luminaire_count", "interior.installed_power_w", "exterior.luminaire_count",
+              "exterior.installed_power_w", "emergency.luminaire_count", "emergency.installed_power_w"]
+}

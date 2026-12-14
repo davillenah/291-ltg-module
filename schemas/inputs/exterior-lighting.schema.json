@@ -1,0 +1,164 @@
+{
+ "title": "Inputs of exterior-lighting",
+ "type": "object",
+ "properties": {
+  "areas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "area_m2": {
+      "type": "number"
+     },
+     "beam_utilisation": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "luminaire": {
+      "type": "string"
+     },
+     "maintenance": {
+      "type": "number"
+     },
+     "name": {
+      "type": "string"
+     },
+     "operating_hours": {
+      "type": "number"
+     },
+     "review": {
+      "type": "string"
+     },
+     "target_lux": {
+      "type": "number"
+     },
+     "target_source": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "area_m2",
+     "beam_utilisation",
+     "id",
+     "luminaire",
+     "maintenance",
+     "name",
+     "review",
+     "target_lux",
+     "target_source"
+    ]
+   }
+  },
+  "output_text": {
+   "type": "object",
+   "properties": {
+    "clauses": {
+     "type": "object",
+     "properties": {
+      "conclusions": {
+       "type": "string"
+      },
+      "purpose": {
+       "type": "string"
+      },
+      "references": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "required": [
+      "conclusions",
+      "purpose",
+      "references"
+     ],
+     "additionalProperties": false
+    },
+    "messages": {
+     "type": "object",
+     "properties": {
+      "beam_utilisation_high": {
+       "type": "string"
+      },
+      "beam_utilisation_low": {
+       "type": "string"
+      },
+      "below_target": {
+       "type": "string"
+      },
+      "pending_review": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "beam_utilisation_high",
+      "beam_utilisation_low",
+      "below_target",
+      "pending_review"
+     ],
+     "additionalProperties": false
+    },
+    "words": {
+     "type": "object",
+     "properties": {
+      "approved": {
+       "type": "string"
+      },
+      "no": {
+       "type": "string"
+      },
+      "pending": {
+       "type": "string"
+      },
+      "yes": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "approved",
+      "no",
+      "pending",
+      "yes"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "clauses",
+    "messages",
+    "words"
+   ],
+   "additionalProperties": false
+  },
+  "settings": {
+   "type": "object",
+   "properties": {
+    "beam_utilisation_high": {
+     "type": "number"
+    },
+    "beam_utilisation_low": {
+     "type": "number"
+    },
+    "tag_prefix": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "beam_utilisation_high",
+    "beam_utilisation_low",
+    "tag_prefix"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "areas",
+  "output_text",
+  "settings"
+ ],
+ "additionalProperties": false
+}

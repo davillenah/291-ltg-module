@@ -64,6 +64,7 @@ Read `docs/coding-standards.md` and `docs/testing.md` before changing anything. 
 | Regenerate input schemas | `python harness.py schemas ../00-projects/<project>/<language>/lighting` |
 | List the private documents to be studied | `python harness.py library` |
 | Find data extracted from standards | `python harness.py standards search <words>` |
+| Read a maker's IES or LDT file into the inputs | `python harness.py photometry <file> [--lamp-flux <lm>]` |
 | Create a blank project | `python harness.py new <directory> [--from <project>] [--system industrial]` |
 | Run a numbered simulation for the user (both languages) | `python harness.py simulate ../00-projects/<project>/<language>/lighting [--offline]` |
 | Revise a simulation inside its own folder | `python harness.py simulate ../00-projects/<project>/<language>/lighting --revise NNN [--reason "..."]` |

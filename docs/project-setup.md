@@ -11,6 +11,12 @@ Sentences that depend on the installation are `@@CLAUSE_<NAME>@@` markers filled
 The specification can compose them from its library. A clause written in the inputs replaces the composed one.
 Library wording is a starting point and needs professional review.
 
+## Example
+`examples/commercial-lighting` is a complete project with fictitious data (`synthetic_data: true`): a classroom, an
+office and a corridor, two exterior areas and an emergency room. Run it with
+`python harness.py run examples/commercial-lighting --offline [--lang en]`; copy it with
+`python harness.py new <directory> --from examples/commercial-lighting`.
+
 ## Choosing modules
 `project.json` lists the modules to run. The design chain they read is required.
 

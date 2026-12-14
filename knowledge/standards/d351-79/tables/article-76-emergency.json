@@ -1,0 +1,27 @@
+{
+ "standard": "D351-79",
+ "review": "pending",
+ "source": {
+  "file": null,
+  "pages": [],
+  "note": "The source of EPC-291 gives the clause but not the file or the page. A person must supply them before any value is approved or used."
+ },
+ "id": "article-76-emergency",
+ "title": "Article 76: minimum emergency illuminance at 0.80 m above the floor",
+ "keywords": [
+  "emergency",
+  "illuminance",
+  "escape",
+  "article 76"
+ ],
+ "clause": "Article 76",
+ "rows": [
+  {
+   "id": "D351-art76-emergencia",
+   "summary": "Minimum emergency illuminance at 0.80 m above the floor.",
+   "value": 40,
+   "unit": "lx"
+  }
+ ],
+ "verify_clause": true
+}

@@ -1,0 +1,160 @@
+{
+ "settings": {
+  "max_output_ratio": 1.02,
+  "step_deg": 1.0
+ },
+ "luminaires": [
+  {
+   "id": "LD-01",
+   "name": "Luminaria de ejemplo de 2 lámparas",
+   "kind": "interior",
+   "lamps": 2,
+   "lamp_flux_lm": 2400,
+   "efficiency": 1.0,
+   "power_w": 72,
+   "photometry": {
+    "gamma_deg": [
+     0,
+     10,
+     20,
+     30,
+     40,
+     50,
+     60,
+     70,
+     80,
+     90
+    ],
+    "intensity_cd_per_klm": [
+     318.3,
+     313.5,
+     299.1,
+     275.7,
+     243.8,
+     204.6,
+     159.2,
+     108.9,
+     55.3,
+     0.0
+    ]
+   }
+  },
+  {
+   "id": "LD-02",
+   "name": "Panel de ejemplo de 1 lámpara",
+   "kind": "interior",
+   "lamps": 1,
+   "lamp_flux_lm": 3600,
+   "efficiency": 0.9,
+   "power_w": 36,
+   "spacing_ratio": 1.5,
+   "photometry": {
+    "gamma_deg": [
+     0,
+     10,
+     20,
+     30,
+     40,
+     50,
+     60,
+     70,
+     80,
+     90
+    ],
+    "intensity_cd_per_klm": [
+     318.3,
+     313.5,
+     299.1,
+     275.7,
+     243.8,
+     204.6,
+     159.2,
+     108.9,
+     55.3,
+     0.0
+    ]
+   },
+   "cu_table": {
+    "axis": "k",
+    "axis_values": [
+     0.6,
+     1.0,
+     1.5,
+     2.0,
+     3.0
+    ],
+    "reflectances": [
+     [
+      0.7,
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.3,
+      0.1
+     ]
+    ],
+    "values": [
+     [
+      0.45,
+      0.4
+     ],
+     [
+      0.58,
+      0.52
+     ],
+     [
+      0.68,
+      0.62
+     ],
+     [
+      0.74,
+      0.68
+     ],
+     [
+      0.8,
+      0.75
+     ]
+    ]
+   }
+  },
+  {
+   "id": "LX-01",
+   "name": "Proyector de ejemplo",
+   "kind": "exterior",
+   "lamps": 1,
+   "lamp_flux_lm": 12000,
+   "efficiency": 0.9,
+   "power_w": 100
+  },
+  {
+   "id": "LE-01",
+   "name": "Luminaria de emergencia de ejemplo",
+   "kind": "emergency",
+   "lamps": 1,
+   "lamp_flux_lm": 300,
+   "efficiency": 1.0,
+   "power_w": 5
+  }
+ ],
+ "output_text": {
+  "words": {
+   "yes": "Sí",
+   "no": "No"
+  },
+  "messages": {
+   "output_ratio_above_limit": "La tabla de intensidades de la luminaria {id} emite el {percent} % del flujo de sus lámparas: revise los valores y su unidad (cd por klm).",
+   "no_photometry": "La luminaria {id} no trae tabla de intensidades: no se podrá calcular su mapa de iluminancias.",
+   "duplicated_id": "El código {id} está repetido."
+  },
+  "clauses": {
+   "purpose": "Este documento calcula el catálogo de luminarias de la instalación de ejemplo. Los datos de entrada son ficticios.",
+   "conclusions": "Los resultados dependen de valores sujetos a revisión profesional; ningún agente aprueba la ingeniería.",
+   "references": [
+    "Datos de diseño del proyecto de ejemplo.",
+    "Datos del fabricante declarados en el catálogo de luminarias."
+   ]
+  }
+ }
+}

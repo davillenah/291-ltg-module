@@ -1,0 +1,45 @@
+{
+ "standard": "D351-79",
+ "review": "pending",
+ "source": {
+  "file": null,
+  "pages": [],
+  "note": "The source of EPC-291 gives the clause but not the file or the page. A person must supply them before any value is approved or used."
+ },
+ "id": "annex-iv-table-3-luminance-ratios",
+ "title": "Annex IV, Table 3: maximum luminance ratios in the field of view",
+ "keywords": [
+  "luminance",
+  "ratio",
+  "glare",
+  "field of view",
+  "table 3"
+ ],
+ "clause": "Annex IV, Table 3",
+ "rows": [
+  {
+   "id": "D351-AIV-T3-central",
+   "summary": "Central field of view (30 degree cone), against the task.",
+   "value": 3,
+   "unit": "ratio"
+  },
+  {
+   "id": "D351-AIV-T3-periferico",
+   "summary": "Peripheral field of view (90 degree cone).",
+   "value": 10,
+   "unit": "ratio"
+  },
+  {
+   "id": "D351-AIV-T3-fuente-fondo",
+   "summary": "Between a light source and its background.",
+   "value": 20,
+   "unit": "ratio"
+  },
+  {
+   "id": "D351-AIV-T3-dos-puntos",
+   "summary": "Between any two points of the field of view.",
+   "value": 40,
+   "unit": "ratio"
+  }
+ ]
+}

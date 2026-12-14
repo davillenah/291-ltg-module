@@ -1,0 +1,25 @@
+{
+ "output_text": {
+  "words": {
+   "yes": "Yes",
+   "no": "No",
+   "not_computed": "not calculated"
+  },
+  "messages": {
+   "no_photometry": "Room {id}: luminaire {luminaire} has no intensity table; the map was not calculated.",
+   "min_over_avg": "Room {id}: the minimum/average ratio ({value}) is below {limit}: the darkest zone is too dark.",
+   "max_over_avg": "Room {id}: the maximum/average ratio ({value}) is above {limit}: there are bright spots.",
+   "max_over_min": "Room {id}: the maximum/minimum ratio ({value}) is above {limit}: strong contrast between zones.",
+   "direct_check_failed": "Room {id}: the direct average ({direct} lx) does not reach the acceptable minimum ({minimum} lx); the flux-method average and the point-by-point calculation do not agree.",
+   "figure_caption": "Figure {number}. Maintained illuminance map of room {room}."
+  },
+  "clauses": {
+   "purpose": "This document calculates the lux map of the example installation. The input data are fictitious.",
+   "conclusions": "The results depend on values that are subject to professional review; no agent approves engineering.",
+   "references": [
+    "Design data of the example project.",
+    "Maker data declared in the luminaire catalogue."
+   ]
+  }
+ }
+}

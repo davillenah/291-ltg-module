@@ -1,0 +1,62 @@
+{
+ "rooms": [
+  {
+   "name": "Example classroom",
+   "target_source": "example criterion, fictitious"
+  },
+  {
+   "name": "Example office",
+   "target_source": "example criterion, fictitious"
+  },
+  {
+   "name": "Example corridor",
+   "target_source": "example criterion, fictitious"
+  },
+  {
+   "name": "Room with drawn luminaires",
+   "target_source": "example criterion, fictitious"
+  }
+ ],
+ "output_text": {
+  "words": {
+   "yes": "Yes",
+   "no": "No",
+   "meets": "Meets",
+   "does_not_meet": "Does not meet",
+   "not_verifiable": "Not verifiable",
+   "approved": "Approved",
+   "pending": "Pending review",
+   "axis_length": "lengthwise",
+   "axis_width": "crosswise",
+   "spacing_ok": "correct",
+   "spacing_within_tolerance": "within tolerance",
+   "spacing_exceeds": "exceeds",
+   "spacing_not_checked": "a single luminaire",
+   "lumen": "Flux",
+   "zonal": "Zonal",
+   "given_room": "given in the room",
+   "given_luminaire": "given in the luminaire",
+   "table_exact": "table, exact value",
+   "table_interpolated_axis": "table, interpolated along the axis",
+   "table_interpolated_reflectance": "table, interpolated between reflectances",
+   "table_out_of_range": "table, out of range"
+  },
+  "messages": {
+   "pending_review": "The values of room {id} are pending professional review.",
+   "spacing_exceeds": "Room {id}: the {axis} spacing ({spacing} m) exceeds the maximum of {limit} m; the light will not be uniform.",
+   "spacing_tolerated": "Room {id}: the {axis} spacing ({spacing} m) is above the maximum of {limit} m but within the tolerance.",
+   "cu_above_one": "Room {id}: the coefficient of utilisation ({value}) is above the warning value: confirm it with the maker.",
+   "cu_out_of_range": "Room {id}: the room index is outside the luminaire table; the nearest row is kept and nothing is extrapolated.",
+   "ugr_does_not_meet": "Room {id}: the calculated UGR ({calculated}) is above the limit ({limit}).",
+   "below_target": "Room {id}: the average illuminance ({average} lx) does not reach the target ({target} lx)."
+  },
+  "clauses": {
+   "purpose": "This document calculates the interior lighting of the example installation. The input data are fictitious.",
+   "conclusions": "The results depend on values that are subject to professional review; no agent approves engineering.",
+   "references": [
+    "Design data of the example project.",
+    "Maker data declared in the luminaire catalogue."
+   ]
+  }
+ }
+}

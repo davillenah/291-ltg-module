@@ -16,14 +16,17 @@ Lighting design engineering harness. Other disciplines are separate harnesses.
 | `domain` (pure model) | standard library, numpy |
 | `parameters`, `presenter`, `record` | domain, core helpers |
 | `module` (facade) | the layers above, contracts |
-| `shared` (domain knowledge used by several modules) | standard library |
+| `shared` (domain knowledge used by several modules) | standard library, `core.errors` |
 | `core`, `contracts`, `knowledge`, `shared` | never on a concrete module |
 
 Modules never import each other: they exchange data only through published outputs.
 
 ## Shared packages
-`shared/` holds lighting domain knowledge used by several modules (cable and conductor data, short-circuit
-helpers, protection curves). It is pure code and depends on no module. It is empty until the first module that needs it.
+`shared/` holds lighting domain knowledge used by several modules: photometry, coefficient of utilisation, room
+geometry, the lumen method and its grid, point-by-point illuminance, escape-route lighting, floodlights, energy and
+conformity comparisons. It is pure code: no files, no formatting, no design value of its own (every limit, tolerance
+and factor is an argument that a module reads from the project inputs). It depends on no module and may raise
+`core.errors.CalculationError`, the only engine import it is allowed.
 
 ## Design patterns in use
 | Pattern | Where | Why |

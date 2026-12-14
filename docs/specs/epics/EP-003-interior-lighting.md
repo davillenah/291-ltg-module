@@ -13,8 +13,8 @@ Prove that every room meets its illuminance and uniformity requirements.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `interior-lighting` module.
-- [ ] `lux-map` module.
+- [x] `interior-lighting` module.
+- [x] `lux-map` module.
 - [ ] `glare-check` module.
 
 ## Source in EPC-291
