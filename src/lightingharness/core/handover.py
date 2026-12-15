@@ -9,9 +9,9 @@ HANDOVER_VERSION = "1.0.0"
 FOLDER = "handoff"
 
 
-def select(exchange, names):
+def select(exchange, names, allow_synthetic=False):
     """The requested outputs of a complete exchange file, each validated against the contract."""
-    if exchange.get("synthetic_data"):
+    if exchange.get("synthetic_data") and not allow_synthetic:
         raise ContractError("the data of this project is invented: it is not handed to another harness")
     published = {o.name: o for item in exchange["modules"] for o in load_envelope(item).outputs}
     missing = [name for name in names if name not in published]
@@ -20,10 +20,10 @@ def select(exchange, names):
     return [published[name] for name in names]
 
 
-def write_handover(project, profile_path):
+def write_handover(project, profile_path, allow_synthetic=False):
     """Writes ``.lightingharness/build/handoff/<profile>.json`` from the last run of the project."""
     reader = ParameterReader(read_json(profile_path), "profile")
     exchange = read_json(project.build_path / "exchange.json")
-    outputs = select(exchange, reader.raw("outputs"))
+    outputs = select(exchange, reader.raw("outputs"), allow_synthetic)
     envelope = Envelope.create(project.discipline, project.id, HANDOVER_MODULE, HANDOVER_VERSION, outputs)
     return write_json(project.build_path / FOLDER / f"{reader.text('consumer')}.json", envelope.to_dict())

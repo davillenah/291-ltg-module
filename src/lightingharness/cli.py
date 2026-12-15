@@ -78,6 +78,8 @@ def _add_project_files(commands):
     handoff = commands.add_parser("handoff", help="write the design data requested by another harness")
     handoff.add_argument("project", help="project directory, already run")
     handoff.add_argument("--profile", required=True, help="name of a file in handoffs/")
+    handoff.add_argument("--allow-synthetic", action="store_true",
+                         help="hand over invented data too (only for a project declared fictitious by the coordinator)")
     new = commands.add_parser("new", help="create a blank project with every datum to be filled in")
     new.add_argument("directory")
     new.add_argument("--from", dest="source", help="existing project whose modules and wording are kept")
@@ -158,7 +160,7 @@ def _run(arguments):
 
 def _handoff(arguments):
     project = Project.load(arguments.project)
-    print(f"written: {write_handover(project, PROFILES / f'{arguments.profile}.json')}")
+    print(f"written: {write_handover(project, PROFILES / f'{arguments.profile}.json', arguments.allow_synthetic)}")
 
 
 def _new(arguments):

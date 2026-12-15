@@ -103,6 +103,10 @@ class ExamplePipelineTest(unittest.TestCase):
         with self.assertRaisesRegex(ContractError, "invented"):
             write_handover(self.project, ROOT / "handoffs" / "cad-bim.json")
 
+    def test_invented_data_is_handed_over_only_when_asked(self):
+        path = write_handover(self.project, ROOT / "handoffs" / "cad-bim.json", allow_synthetic=True)
+        self.assertTrue(path.is_file())
+
     def test_the_design_is_handed_over_once_the_data_is_not_invented(self):
         exchange = json.loads((self.build / "exchange.json").read_text(encoding="utf-8"))
         exchange.pop("synthetic_data")
